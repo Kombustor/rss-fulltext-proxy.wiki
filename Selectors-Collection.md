@@ -9,3 +9,7 @@
 ### Heise.de Top
 
 `?feed=https://www.heise.de/rss/heise.rdf&selectors=%5B%22p.a-article-header__lead%2C%20div.article-content%20h3%2C%20div.article-content%20%3E%20p%22%5D`
+
+### Spiegel Online Top
+
+`?feed=https://www.spiegel.de/schlagzeilen/tops/index.rss&selectors=%5B"p.article-intro"%2C%20"img.spPanoImageTeaserPic"%2C%20"div%23js-article-column%20p"%5D`
