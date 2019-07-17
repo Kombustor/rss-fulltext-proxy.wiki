@@ -4,4 +4,4 @@
 
 ### Golem.de IT-News
 
-`https://rss.golem.de/rss.php?feed=&selectors=%5B%27article%20p%27%2C%20%27article%20figure.hero%27%2C%20%27article%20h3%3Anot%28.tags__title%29%27%5D`
+`?feed=https://rss.golem.de/rss.php&selectors=%5B%27article%20p%27%2C%20%27article%20figure.hero%27%2C%20%27article%20h3%3Anot%28.tags__title%29%27%5D`
